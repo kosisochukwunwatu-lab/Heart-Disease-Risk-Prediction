@@ -1,0 +1,16 @@
+Heart Disease EDA Report
+1. Overview:
+    - Dataset contains 10,000 rowss and 21 columns.
+    - Missing values were handled for 'Gender', 'Exercise Habits', 'Smoking',
+     'Family Heart Disease', 'Diabetes', 'High Blood Pressure', 'Low HDL Cholesterol',
+     'High LDL Cholesterol', 'Alcohol Consumption', 'Stress Level' and 'Sugar Consumption' (filled with mode)
+    - Missing values were handled for 'Age', 'Blood Pressure', 'Cholesterol Level', 'BMI', 'Sleep Hours',
+     'Triglyceride Level', Fasting Blood Sugar', CRP Level' and 'Homocysteine Level' (filled with median)
+    -Datatype of each columns were accurate.
+
+2. Key Insights:
+    -Dataset contains 80% absent heart disease and 20% present heart diseases
+    -
+
+3.Visual Insights:
+    -Distribution of heart disease status

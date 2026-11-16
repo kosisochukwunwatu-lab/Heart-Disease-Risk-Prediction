@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+kagglehub
+tensorflow
+scikit-learn
+python 3.13.9
